@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #821d30;
+  --color-maroon-dark: #6b1727;
+  --color-cream: #fff9f4;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-maroon);
+  -webkit-font-smoothing: antialiased;
+}
